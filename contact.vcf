@@ -1,11 +1,11 @@
 BEGIN:VCARD
 VERSION:3.0
 N:정;병관;;;
-FN:정병관 팀장 (PH1603 서초)
-ORG:PH1603 서초
+FN:정병관 팀장 (서초 PH1603)
+ORG:서초 PH1603
 TITLE:팀장
 TEL;TYPE=CELL,VOICE:010-7698-8415
 ADR;TYPE=WORK:;;서초동 1603-56;서초구;서울특별시;;대한민국
 URL:https://sook23525-hub.github.io/ph1603-seocho-jung/
-NOTE:PH1603 서초 분양문의 010-7698-8415
+NOTE:서초 PH1603 분양문의 010-7698-8415
 END:VCARD
